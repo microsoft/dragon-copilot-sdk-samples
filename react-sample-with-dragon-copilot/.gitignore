@@ -2,6 +2,9 @@
 .DS_Store
 *.local
 *.log*
+/local/
+/public/local-dragon-copilot-sdk.js
+/public/dragon-copilot-sdk-beta.js
 
 # Dist
 node_modules

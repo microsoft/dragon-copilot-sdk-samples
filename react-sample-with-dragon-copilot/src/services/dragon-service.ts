@@ -1,4 +1,4 @@
-import type * as Dragon from "@microsoft/dragon-copilot-sdk-types";
+import type { dragon as Dragon } from "@dragon-copilot/dragon-copilot-sdk-types";
 import { BehaviorSubject, Observable } from "rxjs";
 import { environment } from "../environment";
 import { AuthService } from "../services/auth-service";
@@ -102,6 +102,7 @@ export class DragonService {
           scopeBehavior: "ehrScoped",
         },
         environmentId: environment.dragonConfig.environmentId,
+        isStandbyModeEnabled: true,
       });
 
       // If ambient mode is enabled, set any session data.
