@@ -1,4 +1,4 @@
-import type * as Dragon from "@microsoft/dragon-copilot-sdk-types";
+import type { dragon as Dragon } from "@dragon-copilot/dragon-copilot-sdk-types";
 import { environment } from "./environment";
 
 /** random correlation ID generator */
